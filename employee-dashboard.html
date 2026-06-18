@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Profile Dashboard</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Modernizr CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/modernizr/2.8.3/modernizr.min.js"></script>
+  </head>
+  <body>
+    <section class="header-section">
+      <header>
+        <h1>Employee Profile Dashboard</h1>
+      </header>
+
+      <section class="search-section">
+        <input
+          type="text"
+          id="searchBox"
+          placeholder="Search Employee"
+          autofocus
+        />
+      </section>
+    </section>
+
+    <section id="employeeContainer">
+      <!-- Employee Cards will load here -->
+    </section>
+
+    <section class="feature-section">
+      <h2>Browser Features</h2>
+      <ul id="featureList"></ul>
+    </section>
+
+    <section class="location-section">
+      <h2>Current Location</h2>
+      <p id="locationInfo">Fetching location...</p>
+    </section>
+
+    <section class="notification-section">
+      <h2>Real-Time Updates</h2>
+      <p id="notification">Waiting for updates...</p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

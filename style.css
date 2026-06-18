@@ -1,0 +1,117 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #333;
+}
+
+/* Search Box */
+.search-section {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#searchBox {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Employee Cards Grid */
+#employeeContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+/* Employee Card */
+.employee-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.employee-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.employee-card h3 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.employee-card p {
+    margin: 5px 0;
+    color: #555;
+}
+
+/* Sections */
+.feature-section,
+.location-section,
+.notification-section {
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.feature-section h2,
+.location-section h2,
+.notification-section h2 {
+    margin-bottom: 10px;
+}
+
+/* Avatar Canvas */
+.employee-card canvas {
+    display: block;
+    margin: 0 auto 15px;
+}
+
+/* Feature List */
+#featureList {
+  list-style: none;
+  padding-left: 0;
+}
+
+#featureList li {
+  padding: 8px;
+  font-size: 16px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
